@@ -209,7 +209,7 @@ void loop() {
     enter(WAITING);
   } else if (state == WAITING && elapsed >= RESPONSE_TIMEOUT_MS) {
     enter(SHOW_ERROR);
-    longBeep();  // 서버가 대답하지 않을 때만 소리로도 알린다
+    longBeep();  // 서버가 대답하지 않을 때는 긴 소리로 알린다
   } else if (state == SHOW_ERROR && elapsed >= ERROR_SHOW_MS) {
     backToIdle();
   }
