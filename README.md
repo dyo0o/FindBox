@@ -1,15 +1,3 @@
-# FindBox — AI 기반 스마트 분실물 보관함
-
-보관함에 습득물을 넣고 문을 닫으면 자동으로 촬영해 물건의 종류·색상·특징을 추출하고, 등록된 분실물과 비교해 **0~100점 매칭률과 판단 이유**를 안내하는 시스템입니다.
-
-- **진행 기간**: 2026.09 ~ 2026.11 (3인 제작 및 전시)
-- **초기 개발계획서**: [seoyeonny05/Capstone-Design](https://github.com/seoyeonny05/Capstone-Design)
-- **사용 기술 (본 저장소)**: Python, Gemini API, OpenCV, Pydantic, C/C++ (Arduino Uno)
-
-<img width="1050" height="1400" alt="findbox_booth" src="https://github.com/user-attachments/assets/8fb7a71c-651a-44f8-9931-9e8f2aa26213" />
-
----
-
 ## 구성 파일 및 사용 설명서
 
 | 파일·폴더                             | 내용                                                       |
